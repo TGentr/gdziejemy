@@ -16,6 +16,31 @@ const places = [
   { name: "Bang Burrito", category: "meksykanska", cuisine: "Burrito", address: "Skotarska 5, Poznań", district: "Stare Miasto", price: "środek", description: "Konkretne burrito w centrum. Los mówi: nie kombinuj, jedz." },
   { name: "Fat Bob Burger", category: "burgery", cuisine: "Burgery", address: "Kramarska 21, Poznań", district: "Stare Miasto", price: "środek", description: "Burgery przy Starym Rynku, gdy dzisiejsza decyzja ma być prosta i sycąca." },
   { name: "Burger Lokalnie", category: "burgery", cuisine: "Burgery", address: "Głogowska 162, Poznań", district: "Łazarz", price: "środek", description: "Łazarski adres na burgera poza najbardziej oczywistymi szlakami centrum." }
+  ,
+  { name: "Zen On Ramen", category: "azjatycka", cuisine: "Ramen", address: "Święty Marcin 21, Poznań", district: "Centrum", price: "środek", description: "Jeden z najbardziej znanych ramenów w Poznaniu. Los każe wziąć dużą miskę i nie żałować." },
+  { name: "Ichiban Ramen Shop", category: "azjatycka", cuisine: "Ramen", address: "Wroniecka 5, Poznań", district: "Stare Miasto", price: "środek", description: "Ramen przy Starym Mieście, dobry na chłodny dzień i konkretny głód." },
+  { name: "Haru Sushi", category: "azjatycka", cuisine: "Sushi", address: "Katowicka 67B, Poznań", district: "Rataje", price: "środek / wyżej", description: "Bardzo wysoko oceniane sushi na Ratajach. Warto rozważyć rezerwację." },
+  { name: "Drzewo Wiśni", category: "azjatycka", cuisine: "Sushi i kuchnia azjatycka", address: "Stary Rynek 93, Poznań", district: "Stary Rynek", price: "wyżej", description: "Sushi i azjatyckie dania przy Starym Rynku, bardziej na kolację niż szybki lunch." },
+  { name: "Mozaika", category: "azjatycka", cuisine: "Kuchnia azjatycka", address: "Wrocławska 14, Poznań", district: "Stare Miasto", price: "środek", description: "Popularny azjatycki adres w centrum, dobry gdy nie możesz wybrać jednego kraju." },
+  { name: "Orzo Olive", category: "pizza", cuisine: "Kuchnia włoska", address: "Garbary 67a, Poznań", district: "Stare Miasto", price: "środek", description: "Włoskie klasyki, pizza i makarony w dużym lokalu przy Garbarach." },
+  { name: "Pansa Piena", category: "pizza", cuisine: "Kuchnia włoska", address: "Plac Wielkopolski, pawilon 8, Poznań", district: "Stare Miasto", price: "tanio / środek", description: "Mały włoski adres przy placu Wielkopolskim, dobry na szybki makaron lub pizzę." },
+  { name: "A nóż widelec", category: "polska", cuisine: "Współczesna kuchnia polska", address: "Czechosłowacka 133, Poznań", district: "Dębiec", price: "wyżej", description: "Sezonowa, współczesna kuchnia polska z rekomendacją Michelin. To los na specjalną okazję." },
+  { name: "Pierogi Jeżyckie", category: "polska", cuisine: "Pierogi", address: "Jana Henryka Dąbrowskiego 45, Poznań", district: "Jeżyce", price: "tanio", description: "Dużo smaków pierogów, także wege. Prosty i bardzo poznański wybór na obiad." },
+  { name: "Bar Mleczny Pod Arkadami", category: "polska", cuisine: "Bar mleczny", address: "Plac Ratajskiego 10, Poznań", district: "Centrum", price: "tanio", description: "Klasyczny bar mleczny i domowe obiady bez zadęcia. Nostalgia w cenie." },
+  { name: "Towarowa na Wodnej", category: "sniadania", cuisine: "Śniadania i kolacje", address: "Wodna 12, Poznań", district: "Stare Miasto", price: "środek", description: "Śniadania i kolacje przy Starym Rynku, gdy dzień ma zacząć się spokojnie." },
+  { name: "ALEkosmos", category: "sniadania", cuisine: "Śniadania i kawiarnia", address: "Jackowskiego 43, Poznań", district: "Jeżyce", price: "środek", description: "Jeżycka śniadaniówka z kawą i słodkościami, także w wersjach roślinnych." },
+  { name: "Trzecia Kawa", category: "sniadania", cuisine: "Kawiarnia i śniadania", address: "Polna 1, Poznań", district: "Jeżyce", price: "środek", description: "Kawa i śniadanie na Jeżycach. Dobry los na leniwy poranek." },
+  { name: "Jaglana", category: "sniadania", cuisine: "Kawiarnia i śniadania", address: "Kramarska 1/5, Poznań", district: "Stare Miasto", price: "środek", description: "Śniadaniowy adres przy Starym Rynku, gdy kawa ma być równie ważna jak jedzenie." },
+  { name: "Coś Breakfast & Prosecco", category: "sniadania", cuisine: "Śniadania", address: "Żydowska 33, Poznań", district: "Stare Miasto", price: "środek", description: "Popularne śniadania kilka kroków od Starego Rynku, z opcją prosecco dla chętnych." },
+  { name: "Taj-India", category: "swiat", cuisine: "Kuchnia indyjska", address: "Wiankowa 3, Poznań", district: "Rataje", price: "środek", description: "Indyjskie curry i klasyki nad Wartą, po ratajskiej stronie miasta." },
+  { name: "Thali Poznań", category: "swiat", cuisine: "Kuchnia indyjska i tajska", address: "Ratajczaka 30, Poznań", district: "Centrum", price: "środek", description: "Indyjskie i tajskie smaki w centrum, gdy los ma być aromatyczny." },
+  { name: "Yummy Punjaby", category: "swiat", cuisine: "Kuchnia indyjska", address: "Kantaka 8/9, Poznań", district: "Centrum", price: "środek", description: "Curry, naan i zestawy lunchowe w centrum Poznania." },
+  { name: "Chinkalnia", category: "swiat", cuisine: "Kuchnia gruzińska", address: "Klasztorna 26, Poznań", district: "Stare Miasto", price: "środek", description: "Chinkali i gruzińskie klasyki przy Starym Mieście." },
+  { name: "Gruzińska Knajpka", category: "swiat", cuisine: "Kuchnia gruzińska", address: "Kwiatowa 6/2, Poznań", district: "Centrum", price: "środek", description: "Kameralny gruziński adres w centrum, dobry na chaczapuri." },
+  { name: "Chmeli Suneli", category: "swiat", cuisine: "Kuchnia gruzińska", address: "Masztalarska 8, Poznań", district: "Stare Miasto", price: "środek / wyżej", description: "Gruzińska uczta i wino w bramie przy Masztalarskiej." },
+  { name: "Turecka-Szama", category: "swiat", cuisine: "Kuchnia turecka i bliskowschodnia", address: "Głogowska 99A, Poznań", district: "Łazarz", price: "tanio / środek", description: "Tureckie i bliskowschodnie dania na Łazarzu, znane między innymi z kebabów." },
+  { name: "Kuchnia PoWolność", category: "wege", cuisine: "Kuchnia roślinna", address: "Kanałowa 15, Poznań", district: "Łazarz", price: "środek", description: "Sezonowe roślinne obiady i comfort food niedaleko dworca." }
+
 ];
 
 const drawButton = document.querySelector("#draw");

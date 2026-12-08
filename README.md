@@ -5,7 +5,7 @@ Jedno kliknięcie losuje lokal do jedzenia w Poznaniu. Strona zachowuje fioletow
 ## Funkcje
 
 - losowanie bez powtórek, dopóki nie skończy się pula wybranej kategorii,
-- filtry: pizza, kuchnia azjatycka, wege, polska, meksykańska i burgery,
+- filtry: pizza, kuchnia azjatycka, wege, polska, meksykańska, burgery, śniadania i kuchnie świata,
 - adres, dzielnica, orientacyjny poziom cen i krótki opis lokalu,
 - link do wyszukania lokalu na mapie,
 - responsywny układ na telefon i komputer,
