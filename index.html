@@ -1,36 +1,46 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="pl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title></title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@800;900&display=swap" rel="stylesheet">
-    <link href='https://fonts.googleapis.com/css?family=Work+Sans:400,700,800&subset=latin,latin-ext' rel='stylesheet' type='text/css'>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nie możesz zdecydować, gdzie zjeść w Poznaniu? Wylosuj lokal jednym kliknięciem.">
+  <meta name="theme-color" content="#8320c1">
+  <title>Poznań — Gdzie dziś jemy?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <div class="main">
-        
-        <h1>POZNAŃ <br>GDZIE JEMY?</h1>
-       
-        </div>
-
-
+  <header class="hero">
+    <p class="eyebrow">Poznań</p>
+    <h1>Gdzie<br>dziś jemy?</h1>
+    <p class="lead">Koniec z „nie wiem, wybierz ty”. Jedno kliknięcie i decyzja podjęta.</p>
+  </header>
+  <main class="panel">
+    <div class="filters" role="group" aria-label="Rodzaj kuchni">
+      <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Wszystko</button>
+      <button class="filter" type="button" data-filter="pizza" aria-pressed="false">Pizza</button>
+      <button class="filter" type="button" data-filter="azjatycka" aria-pressed="false">Azjatycka</button>
+      <button class="filter" type="button" data-filter="wege" aria-pressed="false">Wege</button>
+      <button class="filter" type="button" data-filter="polska" aria-pressed="false">Polska</button>
+      <button class="filter" type="button" data-filter="meksykanska" aria-pressed="false">Meksykańska</button>
+      <button class="filter" type="button" data-filter="burgery" aria-pressed="false">Burgery</button>
     </div>
-    
-    <div class="main2">
-       
-        <button id="wybierz" type="button"><h3>Wylosuj miejsce!</h3></button>
-        <div class="wyswietl">
-            <blockquote><h2 id = "quote"> </h2></blockquote>
-            <h3 id = "autor"> </h3>
-        </div>
-
-
-    </div>
-    <script src="script.js"></script>
+    <button id="draw" class="draw" type="button">Wylosuj miejsce!</button>
+    <section id="result" class="result" aria-live="polite" aria-atomic="true">
+      <p class="result-kicker">Gotowy?</p>
+      <h2 id="place-name">Kliknij i jedziemy</h2>
+      <p id="place-meta" class="place-meta">Wylosujemy jeden z poznańskich lokali. Bez powtórek, dopóki nie przejdziemy całej listy.</p>
+      <p id="place-description" class="place-description"></p>
+      <div class="actions">
+        <a id="map-link" class="map-link" href="#" target="_blank" rel="noopener" hidden>Pokaż na mapie ↗</a>
+        <button id="again" class="again" type="button" hidden>Nie to. Losuj jeszcze raz</button>
+      </div>
+    </section>
+    <p class="counter"><span id="counter">0</span> lokali w puli · godziny otwarcia sprawdź przed wyjściem</p>
+  </main>
+  <footer><p>Zrobione w Poznaniu. Smacznego!</p></footer>
 </body>
 </html>
