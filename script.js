@@ -73,6 +73,7 @@ const placeMeta = document.querySelector("#place-meta");
 const placeDescription = document.querySelector("#place-description");
 const mapLink = document.querySelector("#map-link");
 const counter = document.querySelector("#counter");
+const counterNoun = document.querySelector("#counter-noun");
 const filterButtons = [...document.querySelectorAll(".filter")];
 
 let activeFilter = "all";
@@ -101,8 +102,20 @@ function refillDeck() {
   }
 }
 
+function placeNoun(count) {
+  if (count === 1) return "lokal";
+  const lastDigit = count % 10;
+  const lastTwoDigits = count % 100;
+  if (lastDigit >= 2 && lastDigit <= 4 && (lastTwoDigits < 12 || lastTwoDigits > 14)) {
+    return "lokale";
+  }
+  return "lokali";
+}
+
 function updateCounter() {
-  counter.textContent = filteredPlaces().length;
+  const count = filteredPlaces().length;
+  counter.textContent = count;
+  counterNoun.textContent = placeNoun(count);
 }
 
 function showPlace(place) {
