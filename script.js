@@ -40,7 +40,29 @@ const places = [
   { name: "Chmeli Suneli", category: "swiat", cuisine: "Kuchnia gruzińska", address: "Masztalarska 8, Poznań", district: "Stare Miasto", price: "środek / wyżej", description: "Gruzińska uczta i wino w bramie przy Masztalarskiej." },
   { name: "Turecka-Szama", category: "swiat", cuisine: "Kuchnia turecka i bliskowschodnia", address: "Głogowska 99A, Poznań", district: "Łazarz", price: "tanio / środek", description: "Tureckie i bliskowschodnie dania na Łazarzu, znane między innymi z kebabów." },
   { name: "Kuchnia PoWolność", category: "wege", cuisine: "Kuchnia roślinna", address: "Kanałowa 15, Poznań", district: "Łazarz", price: "środek", description: "Sezonowe roślinne obiady i comfort food niedaleko dworca." }
-
+,
+  { name: "Festa Napoli", category: "pizza", cuisine: "Pizza neapolitańska", address: "Murna 3A, Poznań", district: "Stare Miasto", price: "środek", description: "Neapolitańska pizza kilka kroków od Starego Rynku, gdy los ma smakować jak krótki wypad do Włoch." },
+  { name: "Pizzeria Sicilia", category: "pizza", cuisine: "Pizza sycylijska", address: "Kościelna 56, Poznań", district: "Jeżyce", price: "środek", description: "Jeżycka pizzeria z sycylijskim charakterem i wierną ekipą stałych gości." },
+  { name: "Bar a Boo", category: "pizza", cuisine: "Kuchnia włoska", address: "Taczaka 11/2, Poznań", district: "Centrum", price: "środek / wyżej", description: "Włoskie klasyki, pizza i makarony przy Taczaka. Dobry adres na kolację w centrum." },
+  { name: "Yetztu", category: "azjatycka", cuisine: "Ramen", address: "Krysiewicza 6, Poznań", district: "Centrum", price: "środek", description: "Popularny ramen w centrum. Przyjdź głodny, wyjdź szczęśliwy." },
+  { name: "Tonari", category: "azjatycka", cuisine: "Kuchnia japońska", address: "Jackowskiego 37, Poznań", district: "Jeżyce", price: "środek / wyżej", description: "Tradycyjna kuchnia japońska na Jeżycach, spokojniejsza alternatywa dla ramenowych kolejek." },
+  { name: "Kyokai Sushi Bar", category: "azjatycka", cuisine: "Sushi", address: "Wojskowa 4, Poznań", district: "Grunwald", price: "środek / wyżej", description: "Wysoko oceniane sushi na Grunwaldzie, poza utartym szlakiem centrum." },
+  { name: "Nadzieja", category: "wege", cuisine: "Kuchnia roślinna", address: "Zwierzyniecka 3/1, Poznań", district: "Jeżyce", price: "środek / wyżej", description: "Sezonowa kuchnia roślinna w podwórku Bałtyku. Pierogi, falafel i piękne wnętrze." },
+  { name: "Co jak co", category: "wege", cuisine: "Śniadania wegetariańskie i wegańskie", address: "Taczaka 2, Poznań", district: "Centrum", price: "środek", description: "Roślinne śniadania przez cały dzień: szakszuka, tofucznica, bajgle i domowe ciasta." },
+  { name: "Hyćka", category: "polska", cuisine: "Kuchnia wielkopolska", address: "Rynek Śródecki 17, Poznań", district: "Śródka", price: "środek", description: "Pyry z gzikiem, czernina, szagówki i kaczka z pyzami w sercu Śródki." },
+  { name: "Bamberka", category: "polska", cuisine: "Kuchnia wielkopolska", address: "Stary Rynek 2, Poznań", district: "Stary Rynek", price: "środek / wyżej", description: "Wielkopolska klasyka przy Studzience Bamberki, w samym środku Starego Rynku." },
+  { name: "The Mexican", category: "meksykanska", cuisine: "Kuchnia meksykańska", address: "Kramarska 19, Poznań", district: "Stare Miasto", price: "środek", description: "Duży, kolorowy Meksyk przy Starym Rynku: tacos, nachosy i klimat pueblo." },
+  { name: "El Patio Tacos & Amigos", category: "meksykanska", cuisine: "Tacos", address: "Święty Marcin 28, Poznań", district: "Centrum", price: "środek", description: "Tacos w centrum, gdy decyzja ma być szybka, a smaki konkretne." },
+  { name: "La Papaya", category: "meksykanska", cuisine: "Wegańska kuchnia meksykańska", address: "Szamarzewskiego 8, Poznań", district: "Jeżyce", price: "środek", description: "Wegański Meksyk na Jeżycach: burrito i tacos z roślinnym chorizo." },
+  { name: "Smolny Burger", category: "burgery", cuisine: "Burgery", address: "Gwarna 10, Poznań", district: "Centrum", price: "środek", description: "Burgery w centrum, wysoko oceniane i bez zbędnej ceremonii." },
+  { name: "MyBurger", category: "burgery", cuisine: "Burgery", address: "Wrocławska 5, Poznań", district: "Stare Miasto", price: "środek", description: "Burger przy Wrocławskiej, dobry przystanek podczas spaceru po Starym Mieście." },
+  { name: "Fabryka Burgerów", category: "burgery", cuisine: "Burgery", address: "Piątkowska 84E, Poznań", district: "Piątkowo", price: "środek", description: "Burgerowa opcja na północy miasta, gdy centrum jest za daleko." },
+  { name: "Bo.", category: "sniadania", cuisine: "Śniadania", address: "Kościuszki 84, Poznań", district: "Centrum", price: "środek", description: "Kultowe poznańskie śniadania przy Zamku Cesarskim, z ogródkiem na ciepłe dni." },
+  { name: "Bajzel", category: "sniadania", cuisine: "Śniadania i bajgle", address: "Taczaka 23, Poznań", district: "Centrum", price: "środek", description: "Bajgle i śniadania przy Taczaka. Los mówi: zacznij dzień porządnie." },
+  { name: "Bajgle Króla Jana", category: "sniadania", cuisine: "Bajgle i śniadania", address: "Kraszewskiego 15, Poznań", district: "Jeżyce", price: "środek", description: "Jeżyckie bajgle z charakterem, dobre na śniadanie i lunch." },
+  { name: "Pitagoras", category: "swiat", cuisine: "Kuchnia grecka", address: "Wawrzyniaka 19, Poznań", district: "Jeżyce", price: "środek", description: "Grecki street food na Jeżycach: pita, tzatziki i talerz Pitagorasa." },
+  { name: "Pasodobre", category: "swiat", cuisine: "Kuchnia hiszpańska i tapas", address: "Śniadeckich 25, Poznań", district: "Łazarz", price: "środek / wyżej", description: "Hiszpańskie tapas przy targach. Najlepiej smakuje w większym gronie." },
+  { name: "Santé!", category: "swiat", cuisine: "Kuchnia śródziemnomorska", address: "Żydowska 28, Poznań", district: "Stare Miasto", price: "wyżej", description: "Francja, Hiszpania i Włochy na jednym talerzu, z ogródkiem przy Żydowskiej." }
 ];
 
 const drawButton = document.querySelector("#draw");
