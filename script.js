@@ -62,7 +62,12 @@ const places = [
   { name: "Bajgle Króla Jana", category: "sniadania", cuisine: "Bajgle i śniadania", address: "Kraszewskiego 15, Poznań", district: "Jeżyce", price: "środek", description: "Jeżyckie bajgle z charakterem, dobre na śniadanie i lunch." },
   { name: "Pitagoras", category: "swiat", cuisine: "Kuchnia grecka", address: "Wawrzyniaka 19, Poznań", district: "Jeżyce", price: "środek", description: "Grecki street food na Jeżycach: pita, tzatziki i talerz Pitagorasa." },
   { name: "Pasodobre", category: "swiat", cuisine: "Kuchnia hiszpańska i tapas", address: "Śniadeckich 25, Poznań", district: "Łazarz", price: "środek / wyżej", description: "Hiszpańskie tapas przy targach. Najlepiej smakuje w większym gronie." },
-  { name: "Santé!", category: "swiat", cuisine: "Kuchnia śródziemnomorska", address: "Żydowska 28, Poznań", district: "Stare Miasto", price: "wyżej", description: "Francja, Hiszpania i Włochy na jednym talerzu, z ogródkiem przy Żydowskiej." }
+  { name: "Santé!", category: "swiat", cuisine: "Kuchnia śródziemnomorska", address: "Żydowska 28, Poznań", district: "Stare Miasto", price: "wyżej", description: "Francja, Hiszpania i Włochy na jednym talerzu, z ogródkiem przy Żydowskiej." },
+  { name: "Carla Trattoria Moderna", category: "pizza", cuisine: "Kuchnia włoska: pasta fresca i pizza", address: "Święty Marcin 34, Poznań", district: "Stare Miasto", price: "środek / wyżej", description: "Współczesna trattoria w centrum: ręcznie robiony makaron na oczach gości, pizza rzymska i lody z oliwą i solą." },
+  { name: "Fantazja Noodle Bar", category: "azjatycka", cuisine: "Kuchnia chińska, noodle bar bezmięsny", address: "Kościelna 56, Poznań", district: "Jeżyce", price: "środek", description: "Ręcznie robione chińskie noodle w bezmięsnym wydaniu, z biang biang na czele. Dla odważnych: stuletnie jajo." },
+  { name: "Czarnomorka", category: "swiat", cuisine: "Ryby i owoce morza", address: "Stary Rynek 62, Poznań", district: "Stare Miasto", price: "środek / wyżej", description: "Luźne bistro z rybami i owocami morza na Starym Rynku: smażone filety, mule, krewetki i ostrygi." },
+  { name: "Romans", category: "sniadania", cuisine: "Śniadania polskie", address: "Jackowskiego 36/4, Poznań", district: "Jeżyce", price: "środek", description: "Kameralna śniadaniownia na piętrze jeżyckiej kamienicy: polskie śniadania do skomponowania i karpatka na deser." },
+  { name: "Tłusta Kaczka", category: "polska", cuisine: "Kuchnia polska i wielkopolska", address: "Wojskowa 4, Poznań", district: "Grunwald", price: "środek / wyżej", description: "Nowość w Starych Koszarach: polska kuchnia Ernesta Jagodzińskiego, z pieczoną kaczką dla dwojga i pyrą z gzikiem." }
 ];
 
 const drawButton = document.querySelector("#draw");
