@@ -307,6 +307,10 @@ function setCity(city, updateUrl = true) {
     button.setAttribute("aria-pressed", String(selected));
   });
   document.body.dataset.city = city;
+  const faviconColors = { poznan: ["#8320c1", "#ffd23f"], wroclaw: ["#0f766e", "#fb923c"], gdansk: ["#155e75", "#f59e0b"], warszawa: ["#b91c1c", "#fca5a5"], krakow: ["#14532d", "#d4af37"] };
+  const [bg, accent] = faviconColors[city];
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="20" fill="${bg}"/><circle cx="50" cy="50" r="34" fill="#fffaf2" stroke="#21142b" stroke-width="5"/><circle cx="50" cy="50" r="22" fill="${accent}" stroke="#21142b" stroke-width="4"/><circle cx="42" cy="43" r="5" fill="#dc2626"/><circle cx="59" cy="47" r="5" fill="#dc2626"/><circle cx="49" cy="60" r="5" fill="#dc2626"/></svg>`;
+  document.querySelector('link[rel="icon"]').href = `data:image/svg+xml,${encodeURIComponent(svg)}`;
   cityEyebrow.textContent = cityNames[city];
   footerText.textContent = "Smacznego!";
   document.title = `${cityNames[city]} — Gdzie dziś jemy?`;
