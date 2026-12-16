@@ -226,6 +226,7 @@ function setCity(city, updateUrl = true) {
     button.setAttribute("aria-pressed", String(selected));
   });
   cityTrack.classList.toggle("is-wroclaw", city === "wroclaw");
+  document.body.dataset.city = city;
   cityEyebrow.textContent = cityNames[city];
   footerText.textContent = city === "wroclaw"
     ? "Zrobione we Wrocławiu. Smacznego!"
