@@ -283,3 +283,68 @@ body[data-city="wroclaw"] {
 body[data-city="wroclaw"] .hero::after { content: "🥟  🍜  🌮  🍕  🍔  🥗"; }
 body[data-city="wroclaw"] .eyebrow { transform: rotate(2deg); }
 body { transition: background .4s ease; }
+
+/* Menu miast: bileciki */
+.city-tickets { display: flex; flex-wrap: wrap; gap: .6rem; }
+.city-tickets .city {
+  border: 3px solid var(--ink);
+  background: white;
+  padding: .55rem 1rem;
+  font-size: 1rem;
+  transition: transform .15s ease, background .15s ease;
+}
+.city-tickets .city + .city { border-left: 3px solid var(--ink); }
+.city-tickets .city:hover { transform: translate(-2px,-2px) rotate(-1deg); }
+.city-tickets .city.is-active {
+  background: var(--yellow);
+  box-shadow: 4px 4px 0 var(--ink);
+  transform: rotate(-1.5deg);
+}
+.city-tickets .city[data-city="poznan"] { --ticket: #ffd23f; }
+.city-tickets .city[data-city="wroclaw"] { --ticket: #fb923c; }
+.city-tickets .city[data-city="gdansk"] { --ticket: #f59e0b; }
+.city-tickets .city[data-city="warszawa"] { --ticket: #fca5a5; }
+.city-tickets .city[data-city="krakow"] { --ticket: #d4af37; }
+.city-tickets .city.is-active { background: var(--ticket); }
+
+/* Gdańsk: morski granat i bursztyn */
+body[data-city="gdansk"] {
+  --violet: #155e75;
+  --violet-dark: #0c3547;
+  --ink: #10222b;
+  --paper: #fdf8ee;
+  --yellow: #f59e0b;
+  background:
+    radial-gradient(circle at 88% 8%, rgba(245,158,11,.95) 0 5.5rem, transparent 5.6rem),
+    linear-gradient(135deg, #0e7490, #155e75 48%, #0c3547);
+}
+body[data-city="gdansk"] .hero::after { content: "🐟  🍤  🥟  🍕  🍔  🥗"; }
+body[data-city="gdansk"] .eyebrow { transform: rotate(1.5deg); }
+
+/* Warszawa: głęboka czerwień i krem */
+body[data-city="warszawa"] {
+  --violet: #b91c1c;
+  --violet-dark: #7f1d1d;
+  --ink: #241114;
+  --paper: #fff7ed;
+  --yellow: #fca5a5;
+  background:
+    radial-gradient(circle at 88% 8%, rgba(252,165,165,.95) 0 5.5rem, transparent 5.6rem),
+    linear-gradient(135deg, #dc2626, #b91c1c 48%, #7f1d1d);
+}
+body[data-city="warszawa"] .hero::after { content: "🥟  🍜  🌮  🍕  🍔  🥗"; }
+body[data-city="warszawa"] .eyebrow { transform: rotate(-1deg); }
+
+/* Kraków: butelkowa zieleń i mosiężne złoto */
+body[data-city="krakow"] {
+  --violet: #14532d;
+  --violet-dark: #052e16;
+  --ink: #16211a;
+  --paper: #faf3e3;
+  --yellow: #d4af37;
+  background:
+    radial-gradient(circle at 88% 8%, rgba(212,175,55,.95) 0 5.5rem, transparent 5.6rem),
+    linear-gradient(135deg, #166534, #14532d 48%, #052e16);
+}
+body[data-city="krakow"] .hero::after { content: "🥨  🥟  🍕  🍜  🍔  🥗"; }
+body[data-city="krakow"] .eyebrow { transform: rotate(2deg); }
