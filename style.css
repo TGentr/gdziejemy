@@ -348,3 +348,15 @@ body[data-city="krakow"] {
 }
 body[data-city="krakow"] .hero::after { content: "🥨  🥟  🍕  🍜  🍔  🥗"; }
 body[data-city="krakow"] .eyebrow { transform: rotate(2deg); }
+
+/* Sekcje: miasto i kuchnia jako osobne panele */
+.city-switch, .cuisine-switch {
+  border: 3px solid var(--ink);
+  background: white;
+  padding: .9rem 1rem 1rem;
+  margin-bottom: 1rem;
+}
+.city-switch { box-shadow: 5px 5px 0 var(--ink); display: block; }
+.cuisine-switch { margin-bottom: 1.4rem; }
+.city-switch-label { display: block; margin-bottom: .7rem; font-size: .85rem; }
+.cuisine-switch .filters { margin-bottom: 0; }
