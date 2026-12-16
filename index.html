@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css?v=20261216f">
-  <script src="script.js?v=20261216f" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261216g">
+  <script src="script.js?v=20261216g" defer></script>
 </head>
 <body>
   <header class="hero">
@@ -30,7 +30,9 @@
         <button class="city" type="button" data-city="krakow" aria-pressed="false">Kraków</button>
       </div>
     </div>
-    <div class="filters" role="group" aria-label="Rodzaj kuchni">
+    <div class="cuisine-switch">
+      <span class="city-switch-label">Kuchnia</span>
+      <div class="filters" role="group" aria-label="Rodzaj kuchni">
       <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Wszystko</button>
       <button class="filter" type="button" data-filter="pizza" aria-pressed="false">Pizza</button>
       <button class="filter" type="button" data-filter="azjatycka" aria-pressed="false">Azjatycka</button>
@@ -40,6 +42,7 @@
       <button class="filter" type="button" data-filter="burgery" aria-pressed="false">Burgery</button>
       <button class="filter" type="button" data-filter="sniadania" aria-pressed="false">Śniadania</button>
       <button class="filter" type="button" data-filter="swiat" aria-pressed="false">Kuchnie świata</button>
+      </div>
     </div>
     <button id="draw" class="draw" type="button">Wylosuj miejsce!</button>
     <section id="result" class="result" aria-live="polite" aria-atomic="true">
