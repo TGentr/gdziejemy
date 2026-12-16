@@ -223,3 +223,48 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+.city-switch {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .8rem 1rem;
+  margin-bottom: 1.1rem;
+}
+.city-switch-label {
+  font-family: Poppins, sans-serif;
+  font-weight: 900;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.city-switch-track {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 3px solid var(--ink);
+  background: white;
+  box-shadow: 4px 4px 0 var(--ink);
+}
+.city-switch-thumb {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 50%;
+  background: var(--yellow);
+  transition: transform .25s ease;
+}
+.city-switch-track.is-wroclaw .city-switch-thumb { transform: translateX(100%); }
+.city {
+  position: relative;
+  z-index: 1;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  padding: .65rem 1.4rem;
+  font: 800 1.05rem "Work Sans", sans-serif;
+  cursor: pointer;
+}
+.city + .city { border-left: 3px solid var(--ink); }
+@media (max-width: 560px) {
+  .city-switch-track { flex: 1; }
+  .city { padding-inline: .6rem; }
+}
