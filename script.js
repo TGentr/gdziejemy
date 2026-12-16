@@ -308,7 +308,7 @@ function setCity(city, updateUrl = true) {
   });
   document.body.dataset.city = city;
   cityEyebrow.textContent = cityNames[city];
-  footerText.textContent = cityFooter[city];
+  footerText.textContent = "Zrobione ze smakiem. Smacznego!";
   document.title = `${cityNames[city]} — Gdzie dziś jemy?`;
   placeName.textContent = "Kliknij i jedziemy";
   placeMeta.textContent = `Wylosujemy jeden z lokali: ${cityNames[city]}. Bez powtórek, dopóki nie przejdziemy całej listy.`;
