@@ -99,6 +99,87 @@ places.push(
   { name: "BABA", city: "wroclaw", category: "swiat", cuisine: "Modern bistro, gwiazdka Michelin", address: "Nożownicza 1D, Wrocław", district: "Stare Miasto", price: "wyżej", description: "Kameralne bistro Beaty Śniechowskiej z gwiazdką Michelin 2026. Los na specjalną okazję." }
 );
 
+places.push(
+  { name: "OSTRO", city: "gdansk", category: "pizza", cuisine: "Pizza neapolitańska", address: "Długie Pobrzeże 15, Gdańsk", district: "Śródmieście", price: "środek", description: "Neapolitańska pizza nad Motławą, dwukrotnie w rankingu 50 Top Pizza Europa; kolejki są normą." },
+  { name: "Palec do Budki", city: "gdansk", category: "pizza", cuisine: "Pizza neapolitańska", address: "Śląska 17a, Gdańsk", district: "Przymorze Małe", price: "środek", description: "Kieszonkowy lokal na Przymorzu z pizzą neapolitańską pełną dodatków, ulubieniec gdańszczan." },
+  { name: "Publiczna Pizza", city: "gdansk", category: "pizza", cuisine: "Pizza neapolitańska i wino naturalne", address: "Łąkowa 35/38, Gdańsk", district: "Dolne Miasto", price: "środek", description: "Neapolitańskie placki w dawnej Królewskiej Fabryce Karabinów, m.in. z masłem czosnkowym." },
+  { name: "Gyozilla Ramen", city: "gdansk", category: "azjatycka", cuisine: "Ramen i kuchnia japońska", address: "Do Studzienki 23, Gdańsk", district: "Wrzeszcz Górny", price: "środek", description: "Na ramen w Trójmieście jeździ się do Wrzeszcza: buliony kotteri i assari ekipy Kohei Yagiego." },
+  { name: "Akita Ramen", city: "gdansk", category: "azjatycka", cuisine: "Ramen", address: "Bernarda Chrzanowskiego 11, Gdańsk", district: "Wrzeszcz Górny", price: "środek", description: "Esencjonalne buliony i dopracowane dodatki, jedno z najlepszych ramen w Trójmieście." },
+  { name: "AMITORAMEN", city: "gdansk", category: "azjatycka", cuisine: "Ramen", address: "Chmielna 72/lok. U3, Gdańsk", district: "Śródmieście", price: "środek / wyżej", description: "Autorskie rameny na Wyspie Spichrzów, m.in. tantanmen i orange shio z krewetkami." },
+  { name: "Avocado Vegan Bistro", city: "gdansk", category: "wege", cuisine: "Kuchnia wegańska", address: "Wajdeloty 25/1, Gdańsk", district: "Wrzeszcz Dolny", price: "środek", description: "Wegańskie bistro we Wrzeszczu: szakszuka, tofucznica, bajgle i bowle." },
+  { name: "Wavegan", city: "gdansk", category: "wege", cuisine: "Burgery i dania wegańskie", address: "aleja Grunwaldzka 209g, Gdańsk", district: "Wrzeszcz Górny", price: "tanio / środek", description: "Wegańskie burgery z autorskim kotletem, do tego zupy i smoothie." },
+  { name: "Thali Gdańsk", city: "gdansk", category: "wege", cuisine: "Kuchnia indyjska, dużo wege", address: "aleja Grunwaldzka 22, Gdańsk", district: "Wrzeszcz", price: "środek", description: "Indyjskie curry i cała karta dań wegańskich, bardzo wysoko oceniane." },
+  { name: "Pierogarnia Mandu", city: "gdansk", category: "polska", cuisine: "Pierogi i kuchnia polska", address: "Elżbietańska 4/8, Gdańsk", district: "Śródmieście", price: "środek", description: "Kultowe pierogi lepione ręcznie, m.in. z dziczyzną i sosem z leśnych grzybów." },
+  { name: "Tygle Gdańskie", city: "gdansk", category: "polska", cuisine: "Współczesna kuchnia polska i pomorska", address: "Chmielna 10, Gdańsk", district: "Śródmieście", price: "środek / wyżej", description: "Rekomendacja Michelin na Wyspie Spichrzów: pierogi z rakami i dzik w bałtyckim porterze." },
+  { name: "Gdański Bowke", city: "gdansk", category: "polska", cuisine: "Karczma, kuchnia polska i regionalna", address: "Długie Pobrzeże 11, Gdańsk", district: "Śródmieście", price: "środek", description: "Karczma nad Motławą z własnym chlebem, pierogami i piwem warzonym dla lokalu." },
+  { name: "Pueblo", city: "gdansk", category: "meksykanska", cuisine: "Kuchnia teksańsko-meksykańska", address: "Kołodziejska 4, Gdańsk", district: "Śródmieście", price: "środek", description: "Działa od 1999 roku: tacos, burrito, fajitas i margarity w kolorowym wnętrzu." },
+  { name: "La Catrina", city: "gdansk", category: "meksykanska", cuisine: "Nowoczesna kuchnia meksykańska i cocktail bar", address: "Piwna 61/63, Gdańsk", district: "Śródmieście", price: "środek", description: "Współczesny Meksyk na Piwnej: tacos de carnitas i autorskie koktajle." },
+  { name: "MEXICAGA", city: "gdansk", category: "meksykanska", cuisine: "Kuchnia meksykańska", address: "Tartaczna 5, Gdańsk", district: "Śródmieście", price: "środek", description: "Przytulna restauracja meksykańska z tacos, quesadillami i domowymi salsami." },
+  { name: "Billy's American Restaurants", city: "gdansk", category: "burgery", cuisine: "Steki i burgery amerykańskie", address: "Chmielna 3/8, Gdańsk", district: "Śródmieście", price: "środek / wyżej", description: "Amerykańskie steki i burgery na Wyspie Spichrzów, z transmisjami sportowymi." },
+  { name: "POBITEGARY", city: "gdansk", category: "burgery", cuisine: "Burgery i kuchnia amerykańska", address: "Juliusza Słowackiego 21, Gdańsk", district: "Wrzeszcz Górny", price: "środek", description: "Popularna burgerownia we Wrzeszczu, konkretne porcje bez zadęcia." },
+  { name: "Plaża Piekarza", city: "gdansk", category: "burgery", cuisine: "Burgery i bistro piekarni", address: "Orzechowa 1, Gdańsk", district: "Jasień", price: "środek", description: "Burgery w bułkach z własnego wypieku, wyrosłe z jasieńskiej piekarni Mój Piekarz." },
+  { name: "Pomelo Bistro", city: "gdansk", category: "sniadania", cuisine: "Śniadania i bistro z lokalnych produktów", address: "Ogarna 121/122, Gdańsk", district: "Śródmieście", price: "środek", description: "Śniadania 9:00–13:00 i dania z lokalnych produktów, certyfikat Smaki Gdańska." },
+  { name: "Pan Papuga", city: "gdansk", category: "sniadania", cuisine: "Śniadania i kuchnia międzynarodowa", address: "Długa 81/83, Gdańsk", district: "Śródmieście", price: "środek", description: "Śniadania do 13:00 przy Długiej: omlety, szakszuka i jajka w koszulce." },
+  { name: "Geneza Jedzenia i Wina", city: "gdansk", category: "sniadania", cuisine: "Śniadania, pizza i wino", address: "Chmielna 10, Gdańsk", district: "Śródmieście", price: "środek / wyżej", description: "Weekendowe śniadania i dania inspirowane światem z widokiem na Motławę." },
+  { name: "Fino", city: "gdansk", category: "swiat", cuisine: "Nowoczesna kuchnia europejska, Michelin", address: "Grząska 1, Gdańsk", district: "Śródmieście", price: "wyżej", description: "Wyrafinowana kuchnia europejska z lokalnymi akcentami, rekomendacja Michelin." },
+  { name: "Eliksir", city: "gdansk", category: "swiat", cuisine: "Fine dining i foodpairing z koktajlami", address: "Mariana Hemara 1, Gdańsk", district: "Wrzeszcz Górny", price: "wyżej", description: "Zielona Gwiazdka Michelin: dania łączone w pary z koktajlami w Garnizonie." },
+  { name: "Targ Rybny Fishmarkt", city: "gdansk", category: "swiat", cuisine: "Ryby i owoce morza", address: "Targ Rybny 6C, Gdańsk", district: "Śródmieście", price: "środek / wyżej", description: "Bałtyckie ryby i owoce morza nad Motławą, śledź na kilka sposobów to specjalność." }
+);
+
+places.push(
+  { name: "Pizzaiolo", city: "warszawa", category: "pizza", cuisine: "Pizza neapolitańska", address: "Krucza 16/22, Warszawa", district: "Śródmieście", price: "środek", description: "Neapoletana z pieca i odważne smaki w ścisłym centrum, czynna do późna." },
+  { name: "PEZZO", city: "warszawa", category: "pizza", cuisine: "Pizza neapolitańska", address: "Francuska 31, Warszawa", district: "Praga-Południe", price: "środek", description: "Wysoko oceniana pizza neapolitańska na Saskiej Kępie, krojona nożyczkami." },
+  { name: "Ciao a Tutti", city: "warszawa", category: "pizza", cuisine: "Pizza neapolitańska", address: "al. Niepodległości 217, Warszawa", district: "Ochota", price: "środek", description: "Jedyna warszawska pizzeria w europejskiej pięćdziesiątce 50 Top Pizza 2026." },
+  { name: "Uki Uki", city: "warszawa", category: "azjatycka", cuisine: "Kuchnia japońska: udon i ramen", address: "Krucza 23/31, Warszawa", district: "Śródmieście", price: "środek", description: "Kremowe tonkotsu i makaron robiony na miejscu; kolejka przed lokalem to norma." },
+  { name: "Arigator Ramen Shop", city: "warszawa", category: "azjatycka", cuisine: "Ramen", address: "Piękna 56/2, Warszawa", district: "Śródmieście", price: "środek", description: "Mocne, treściwe buliony i sezonowe rameny w małym barze przy Pięknej." },
+  { name: "MUGI izakaya", city: "warszawa", category: "azjatycka", cuisine: "Kuchnia japońska, izakaya", address: "Kolejowa 43/u5, Warszawa", district: "Wola", price: "środek / wyżej", description: "Japońska izakaya na Woli, dobra na wieczór ze znajomymi i dzielenie się daniami." },
+  { name: "Vegan Ramen Shop", city: "warszawa", category: "wege", cuisine: "Ramen wegański", address: "Finlandzka 12a, Warszawa", district: "Praga-Południe", price: "środek", description: "Roślinne umami bez przeprosin na Saskiej Kępie, z kultowym Ram 'n' Cheese." },
+  { name: "Lokal Vegan Bistro", city: "warszawa", category: "wege", cuisine: "Kuchnia wegańska", address: "Krucza 23/31, Warszawa", district: "Śródmieście", price: "środek", description: "Roślinne interpretacje klasyków, w tym słynny wegański schabowy; menu zmienia się co tydzień." },
+  { name: "Vege Miasto", city: "warszawa", category: "wege", cuisine: "Kuchnia wegańska", address: "al. Solidarności 60A, Warszawa", district: "Śródmieście", price: "tanio / środek", description: "Domowa wegańska kuchnia z tysiącami opinii: pierogi z soczewicą i burger z buraka." },
+  { name: "Rozbrat 20", city: "warszawa", category: "polska", cuisine: "Nowoczesna kuchnia polska, gwiazdka Michelin", address: "Rozbrat 20, Warszawa", district: "Śródmieście", price: "wyżej", description: "Sezonowa kuchnia na polskich produktach na Powiślu, z gwiazdką Michelin 2026." },
+  { name: "Stary Dom", city: "warszawa", category: "polska", cuisine: "Klasyczna kuchnia polska", address: "Puławska 104/106, Warszawa", district: "Mokotów", price: "środek", description: "Solidne polskie klasyki i własne pieczywo, miejsce, do którego wraca się po swoje." },
+  { name: "U Fukiera", city: "warszawa", category: "polska", cuisine: "Kuchnia polska", address: "Rynek Starego Miasta 27, Warszawa", district: "Śródmieście", price: "środek / wyżej", description: "Polskie dania w kamienicy na staromiejskim Rynku, klasyk warszawskiej gastronomii." },
+  { name: "Santa Catrina", city: "warszawa", category: "meksykanska", cuisine: "Autentyczna kuchnia meksykańska", address: "Radna 14, Warszawa", district: "Śródmieście", price: "środek", description: "Rodzinna kuchnia polsko-meksykańska na Powiślu: guacamole przy stoliku i mole poblano." },
+  { name: "Señor Lucas Taquería", city: "warszawa", category: "meksykanska", cuisine: "Tacos, burrito, quesadillas", address: "Poznańska 26, Warszawa", district: "Śródmieście", price: "środek", description: "Kameralna taquería z autentycznymi tacosami i ostrością do wyboru." },
+  { name: "El Popo", city: "warszawa", category: "meksykanska", cuisine: "Kuchnia meksykańska", address: "Senatorska 27, Warszawa", district: "Śródmieście", price: "środek / wyżej", description: "Najstarsza meksykańska restauracja w Warszawie, z mariachi i fiestą przy Teatrze Wielkim." },
+  { name: "Smashny Burger", city: "warszawa", category: "burgery", cuisine: "Smash burgery", address: "Wilcza 26, Warszawa", district: "Śródmieście", price: "środek", description: "Podwójny Black Angus dociskany na chrupiącą skórkę, w małym barze przy Wilczej." },
+  { name: "Butter Burger", city: "warszawa", category: "burgery", cuisine: "Burgery premium", address: "Browarna 6, Warszawa", district: "Śródmieście", price: "środek / wyżej", description: "Maślane bułki i sezonowana wołowina od ekipy Crazy Butcher na Powiślu." },
+  { name: "Barn Burger", city: "warszawa", category: "burgery", cuisine: "Burgery i steki", address: "Złota 9, Warszawa", district: "Śródmieście", price: "środek", description: "Najpopularniejsza burgerownia w centrum, ponad 12 tysięcy opinii w Google." },
+  { name: "Charlotte", city: "warszawa", category: "sniadania", cuisine: "Śniadania francuskie i piekarnia", address: "al. Wyzwolenia 18, Warszawa", district: "Śródmieście", price: "środek", description: "Kultowe koszyki pieczywa z konfiturami i czekoladą przy placu Zbawiciela, cały dzień." },
+  { name: "Bułkę przez Bibułkę", city: "warszawa", category: "sniadania", cuisine: "Śniadania przez cały dzień", address: "Zgoda 3, Warszawa", district: "Śródmieście", price: "środek", description: "Bajgle, kanapki z szarpanym mięsem i prosecco do śniadania w luźnym klimacie." },
+  { name: "BAKEN", city: "warszawa", category: "sniadania", cuisine: "Piekarnia i śniadania na zakwasie", address: "Żurawia 6/12, Warszawa", district: "Śródmieście", price: "środek", description: "Chleb na zakwasie z czterech składników i talerzyk kopenhaski w duchu hygge." },
+  { name: "Fado", city: "warszawa", category: "swiat", cuisine: "Kuchnia portugalska", address: "Próżna 12, Warszawa", district: "Śródmieście", price: "środek / wyżej", description: "Nowość z końca sierpnia 2026: francesinha, ośmiornica i pastel de nata." },
+  { name: "Kalbas", city: "warszawa", category: "swiat", cuisine: "Kuchnia karaibska", address: "Hoża 62, Warszawa", district: "Śródmieście", price: "środek", description: "Karaibskie przyprawy w centrum, rzadkość na warszawskiej mapie; otwarte wiosną 2026." },
+  { name: "Puerto Madero", city: "warszawa", category: "swiat", cuisine: "Kuchnia latynoska i argentyńska", address: "Duchnicka 3, Warszawa", district: "Żoliborz", price: "środek / wyżej", description: "Steki z ognia z chimichurri, empanady i ceviche, do tego tango i fortepian." }
+);
+
+places.push(
+  { name: "NOLIO", city: "krakow", category: "pizza", cuisine: "Pizza neapolitańska (certyfikat AVPN)", address: "Krakowska 27, Kraków", district: "Kazimierz", price: "środek", description: "Kultowa pizzeria, która zapoczątkowała krakowską falę neapolitany — ciasto z pieca opalanego drewnem i kolejki w weekendy." },
+  { name: "LOLA", city: "krakow", category: "pizza", cuisine: "Pizza neapolitańska i makarony", address: "Nadwiślańska 7, Kraków", district: "Podgórze", price: "środek", description: "Autorska włoska restauracja przy kładce Bernatka z certyfikowaną pizzą AVPN i ręcznie robionymi makaronami." },
+  { name: "SZCZAPY pizza & wine", city: "krakow", category: "pizza", cuisine: "Pizza neapolitańska i wino", address: "Krupnicza 12, Kraków", district: "Stare Miasto", price: "środek", description: "Kameralny lokal z długo fermentowanym ciastem, warzywnymi dodatkami i winami naturalnymi — uwaga, czynny tylko czw.–niedz." },
+  { name: "Akita Ramen", city: "krakow", category: "azjatycka", cuisine: "Ramen japoński", address: "Węgłowa 4, Kraków", district: "Kazimierz", price: "środek", description: "Według miejskiego przewodnika najlepszy ramen w Krakowie: gęste, kolagenowe tonkotsu i ostry Red Alert tantan." },
+  { name: "KINKI Ramen", city: "krakow", category: "azjatycka", cuisine: "Ramen japoński", address: "Marszałka Józefa Piłsudskiego 1, Kraków", district: "Stare Miasto", price: "środek", description: "Bardzo japoński ramen z makaronem własnej produkcji, gyozą i kakigōri na deser." },
+  { name: "MOLÁM", city: "krakow", category: "azjatycka", cuisine: "Kuchnia tajska", address: "Rajska 3/4, Kraków", district: "Stare Miasto", price: "tanio / środek", description: "Tajska kuchnia jak z nocnych jadłodajni Bangkoku, wyróżniona Bib Gourmand Michelin 2026." },
+  { name: "Veganic", city: "krakow", category: "wege", cuisine: "Kuchnia wegańska", address: "Karmelicka 34, Kraków", district: "Stare Miasto", price: "środek", description: "Nowoczesne wegańskie bistro w willi w centrum: roślinne wersje polskich klasyków i dania kuchni świata." },
+  { name: "Vegab", city: "krakow", category: "wege", cuisine: "Wegański kebab i street food", address: "Starowiślna 8, Kraków", district: "Stare Miasto", price: "tanio / środek", description: "Pierwszy w Polsce w pełni roślinny kebab z autorskim wegańskim „mięsem” — szybki lunch w centrum." },
+  { name: "Hummus Amamamusi", city: "krakow", category: "wege", cuisine: "Kuchnia wegetariańska i wegańska", address: "Beera Meiselsa 4, Kraków", district: "Kazimierz", price: "środek", description: "Przytulna restauracja-kawiarnia słynąca z talerzy z hummusem, śniadań i świeżych wrapów." },
+  { name: "Starka", city: "krakow", category: "polska", cuisine: "Kuchnia polska", address: "Józefa 14, Kraków", district: "Kazimierz", price: "środek", description: "Bardzo wysoko oceniana polska kuchnia na Kazimierzu, znana też z domowych nalewek i wódek." },
+  { name: "Miód Malina", city: "krakow", category: "polska", cuisine: "Kuchnia polska", address: "Grodzka 40, Kraków", district: "Stare Miasto", price: "środek", description: "Pierogi, gołąbki i placki ziemniaczane w ciepłym, wiejskim klimacie przy trakcie królewskim." },
+  { name: "Bufet KRK", city: "krakow", category: "polska", cuisine: "Współczesna kuchnia polska", address: "Dajwór 8, Kraków", district: "Kazimierz", price: "środek / wyżej", description: "Luźniejszy koncept szefa Bottiglierii 1881: polskie klasyki po nowemu, Bib Gourmand Michelin 2026." },
+  { name: "Taco Mexicano", city: "krakow", category: "meksykanska", cuisine: "Kuchnia meksykańska", address: "Poselska 20, Kraków", district: "Stare Miasto", price: "środek", description: "Ponad 30 lat meksykańskich smaków w sercu Krakowa: tacos, burritos, enchiladas i margarity." },
+  { name: "Los Gorditos", city: "krakow", category: "meksykanska", cuisine: "Kuchnia meksykańska i tex-mex", address: "Augustiańska 24/LU2, Kraków", district: "Kazimierz", price: "środek", description: "Burrito, tacos i quesadillas robione od podstaw przy placu Wolnica, do tego margarity." },
+  { name: "Poco Loco", city: "krakow", category: "meksykanska", cuisine: "Kuchnia meksykańska", address: "Czysta 8, Kraków", district: "Stare Miasto", price: "środek", description: "Lekka, zdrowa odsłona kuchni meksykańskiej: tacos, burrito bowle i chili con carne." },
+  { name: "Moaburger", city: "krakow", category: "burgery", cuisine: "Burgery w stylu nowozelandzkim", address: "Mikołajska 3, Kraków", district: "Stare Miasto", price: "środek", description: "Duże, 15-centymetrowe bułki, premium wołowina i domowe sosy — krakowski klasyk burgerowy." },
+  { name: "M22 Beef & Chips", city: "krakow", category: "burgery", cuisine: "Burgery i frytki belgijskie", address: "Świętego Marka 22, Kraków", district: "Stare Miasto", price: "środek", description: "Klasyczne i smash burgery z polskiej wołowiny plus oryginalne frytki belgijskie smażone na tłuszczu wołowym." },
+  { name: "O.G. Smash", city: "krakow", category: "burgery", cuisine: "Smash burgery", address: "Stefana Rogozińskiego 1, Kraków", district: "Grzegórzki", price: "tanio / środek", description: "Nowy, chwalony adres na chrupiące smashe z maślaną bułką brioche przy rondzie Grzegórzeckim." },
+  { name: "Fornir", city: "krakow", category: "sniadania", cuisine: "Śniadania i kawa specialty", address: "Długa 12, Kraków", district: "Stare Miasto", price: "środek", description: "Śniadania przez cały dzień w bajecznym podwórku: kanapki na własnym chlebie i talerzyki do skomponowania." },
+  { name: "Bazaar Bistro", city: "krakow", category: "sniadania", cuisine: "Śniadania, bistro i piekarnia", address: "Plac Nowy 6, Kraków", district: "Kazimierz", price: "środek", description: "Śniadania na własnym pieczywie na zakwasie w samym sercu Kazimierza — od szakszuki po tosty Monte Cristo." },
+  { name: "Poranki", city: "krakow", category: "sniadania", cuisine: "Śniadania i brunch", address: "Plac Bawół 4, Kraków", district: "Kazimierz", price: "środek", description: "Bardzo wysoko oceniane śniadania i ciasta w spokojnej części Kazimierza." },
+  { name: "Folga", city: "krakow", category: "swiat", cuisine: "Kuchnia nowoczesna, wpływy globalne", address: "Estery 12, Kraków", district: "Kazimierz", price: "środek / wyżej", description: "Brasserie przy placu Nowym z Bib Gourmand: ostrygi, arancini, tempura i ceviche w jednej karcie." },
+  { name: "NOAH", city: "krakow", category: "swiat", cuisine: "Kuchnia izraelska i polska", address: "Beera Meiselsa 24, Kraków", district: "Kazimierz", price: "środek", description: "Izraelski food sharing z polskimi sezonowymi produktami, wyróżniony Bib Gourmand Michelin 2026." },
+  { name: "Bottiglieria 1881", city: "krakow", category: "swiat", cuisine: "Fine dining, kuchnia kreatywna", address: "Bocheńska 5, Kraków", district: "Kazimierz", price: "wyżej", description: "Jedyna w Polsce restauracja z dwiema gwiazdkami Michelin — los na wielką okazję, rezerwacja konieczna." }
+);
+
 const drawButton = document.querySelector("#draw");
 const againButton = document.querySelector("#again");
 const result = document.querySelector("#result");
@@ -111,7 +192,8 @@ const counterNoun = document.querySelector("#counter-noun");
 const filterButtons = [...document.querySelectorAll(".filter")];
 
 let activeFilter = "all";
-const cityNames = { poznan: "Poznań", wroclaw: "Wrocław" };
+const cityNames = { poznan: "Poznań", wroclaw: "Wrocław", gdansk: "Gdańsk", warszawa: "Warszawa", krakow: "Kraków" };
+const cityFooter = { poznan: "Zrobione w Poznaniu. Smacznego!", wroclaw: "Zrobione we Wrocławiu. Smacznego!", gdansk: "Zrobione w Gdańsku. Smacznego!", warszawa: "Zrobione w Warszawie. Smacznego!", krakow: "Zrobione w Krakowie. Smacznego!" };
 let activeCity = "poznan";
 try {
   const fromUrl = new URLSearchParams(window.location.search).get("miasto");
@@ -212,7 +294,6 @@ filterButtons.forEach((button) => {
 drawButton.addEventListener("click", drawPlace);
 againButton.addEventListener("click", drawPlace);
 const cityButtons = [...document.querySelectorAll(".city")];
-const cityTrack = document.querySelector(".city-switch-track");
 const cityEyebrow = document.querySelector("#city-eyebrow");
 const footerText = document.querySelector("#footer-text");
 
@@ -225,12 +306,9 @@ function setCity(city, updateUrl = true) {
     button.classList.toggle("is-active", selected);
     button.setAttribute("aria-pressed", String(selected));
   });
-  cityTrack.classList.toggle("is-wroclaw", city === "wroclaw");
   document.body.dataset.city = city;
   cityEyebrow.textContent = cityNames[city];
-  footerText.textContent = city === "wroclaw"
-    ? "Zrobione we Wrocławiu. Smacznego!"
-    : "Zrobione w Poznaniu. Smacznego!";
+  footerText.textContent = cityFooter[city];
   document.title = `${cityNames[city]} — Gdzie dziś jemy?`;
   placeName.textContent = "Kliknij i jedziemy";
   placeMeta.textContent = `Wylosujemy jeden z lokali: ${cityNames[city]}. Bez powtórek, dopóki nie przejdziemy całej listy.`;
