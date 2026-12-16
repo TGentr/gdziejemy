@@ -70,6 +70,35 @@ const places = [
   { name: "Tłusta Kaczka", category: "polska", cuisine: "Kuchnia polska i wielkopolska", address: "Wojskowa 4, Poznań", district: "Grunwald", price: "środek / wyżej", description: "Nowość w Starych Koszarach: polska kuchnia Ernesta Jagodzińskiego, z pieczoną kaczką dla dwojga i pyrą z gzikiem." }
 ];
 
+places.forEach((place) => { place.city = "poznan"; });
+
+places.push(
+  { name: "Oliwa i Ogień", city: "wroclaw", category: "pizza", cuisine: "Pizza neapolitańska", address: "Oławska 27-29, Wrocław", district: "Stare Miasto", price: "środek", description: "Neapolitańska pizza z nadętymi brzegami tuż przy Rynku. Kolejki do wejścia mówią same za siebie." },
+  { name: "VaffaNapoli", city: "wroclaw", category: "pizza", cuisine: "Kuchnia neapolitańska i włoska", address: "Pawła Włodkowica 13, Wrocław", district: "Stare Miasto", price: "środek", description: "Włoski klasyk na Włodkowica: pizza neapolitańska, lunch i aperitivo." },
+  { name: "Piec na Szewskiej", city: "wroclaw", category: "pizza", cuisine: "Pizza i kuchnia włoska", address: "Szewska 44, Wrocław", district: "Stare Miasto", price: "środek", description: "Mała, rodzinna restauracja niedaleko Rynku: pizza z pieca, makarony i desery." },
+  { name: "ato ramen wro", city: "wroclaw", category: "azjatycka", cuisine: "Ramen", address: "Odrzańska 4/5, Wrocław", district: "Stare Miasto", price: "środek", description: "Ramen, po który ustawiają się kolejki na Odrzańskiej. Bulion robi robotę." },
+  { name: "Panda Ramen", city: "wroclaw", category: "azjatycka", cuisine: "Ramen", address: "Białoskórnicza 17/18, Wrocław", district: "Stare Miasto", price: "środek", description: "Popularny ramen w centrum, dobry na konkretny głód i chłodny dzień." },
+  { name: "Gulu Gulu", city: "wroclaw", category: "azjatycka", cuisine: "Kuchnia chińska", address: "Świętego Mikołaja 12, Wrocław", district: "Stare Miasto", price: "środek", description: "Autentyczna chińska kuchnia z makaronem robionym na miejscu. Nowość, o której mówi całe miasto." },
+  { name: "Usta Usta", city: "wroclaw", category: "wege", cuisine: "Bistro wegańskie", address: "Bogusławskiego 67, Wrocław", district: "Przedmieście Świdnickie", price: "środek", description: "Ciekawe smaki w wegańskim wydaniu pod nasypem, do tego naturalne wino." },
+  { name: "Woosabi", city: "wroclaw", category: "wege", cuisine: "Azjatycki fusion, dużo wege", address: "Pawła Włodkowica 21, Wrocław", district: "Stare Miasto", price: "środek", description: "Bao, bowle i śniadania w azjatyckim fusion, z mocną ofertą roślinną." },
+  { name: "W kontakcie", city: "wroclaw", category: "wege", cuisine: "Kuchnia wegetariańska i śniadania", address: "Benedykta Polaka 12/1b, Wrocław", district: "Ołbin", price: "środek", description: "Legendarny hummus, pasty i śniadania do skomponowania na Ołbinie." },
+  { name: "SETKA", city: "wroclaw", category: "polska", cuisine: "Kuchnia polska i bar", address: "Kazimierza Wielkiego 50, Wrocław", district: "Stare Miasto", price: "środek", description: "Tatar, schabowy i pierogi w klimacie dawnych polskich knajp, tuż przy Rynku." },
+  { name: "Konspira", city: "wroclaw", category: "polska", cuisine: "Kuchnia polska", address: "Plac Solny 11, Wrocław", district: "Stare Miasto", price: "środek", description: "Polskie klasyki i pierogi przy placu Solnym, z historią w tle." },
+  { name: "Kantyna", city: "wroclaw", category: "polska", cuisine: "Współczesna kuchnia polska", address: "Pawła Włodkowica 23, Wrocław", district: "Stare Miasto", price: "środek / wyżej", description: "Nowy projekt ekipy IDY: polskie smaki interpretowane po nowemu, w pięknym, przestronnym wnętrzu." },
+  { name: "Vice Tacos", city: "wroclaw", category: "meksykanska", cuisine: "Tacos i burrito", address: "Jana Pawła II 20, Wrocław", district: "Stare Miasto", price: "środek", description: "Tex-mex z klimatem GTA: tacosy i burrito od ekipy, która zrobiła furorę na Gastro Mieście." },
+  { name: "Panczo", city: "wroclaw", category: "meksykanska", cuisine: "Burrito i tacos", address: "Wita Stwosza 13, Wrocław", district: "Stare Miasto", price: "środek", description: "Burrito i tacos w sercu Wrocławia, do tego koktajle." },
+  { name: "Mexico Bar", city: "wroclaw", category: "meksykanska", cuisine: "Kuchnia meksykańska", address: "Rzeźnicza 34, Wrocław", district: "Stare Miasto", price: "środek", description: "Klasyczne enchiladas, guacamole i margarita w latynoskim wnętrzu." },
+  { name: "KRAST", city: "wroclaw", category: "burgery", cuisine: "Smash burgery", address: "Sołtysowicka 5, Wrocław", district: "Sołtysowice", price: "środek", description: "Smash burgery z najwyższej półki, teraz na Sołtysowicach." },
+  { name: "CHAPS Gastropub", city: "wroclaw", category: "burgery", cuisine: "Burgery i gastropub", address: "Księcia Witolda 48e, Wrocław", district: "Kępa Mieszczańska", price: "środek", description: "Smashe i klasyki nad Odrą, do tego fryty z dodatkami." },
+  { name: "Whiskey in the Jar", city: "wroclaw", category: "burgery", cuisine: "Steki i burgery", address: "Rynek 23-24, Wrocław", district: "Stare Miasto", price: "wyżej", description: "Mięsna uczta na Rynku: stek Viking, burger Blue Cheese i żeberka." },
+  { name: "Folgujemy", city: "wroclaw", category: "sniadania", cuisine: "Śniadania i bistro", address: "Kniaziewicza 16, Wrocław", district: "Przedmieście Oławskie", price: "środek", description: "Instytucja wrocławskich śniadań, z sezonowym menu i opcjami wege oraz keto." },
+  { name: "Charlotte", city: "wroclaw", category: "sniadania", cuisine: "Śniadania francuskie i piekarnia", address: "Świętego Antoniego 2/4, Wrocław", district: "Stare Miasto", price: "środek", description: "Francuskie śniadania, wypieki i kawa w Dzielnicy Czterech Wyznań." },
+  { name: "Bułka z Masłem", city: "wroclaw", category: "sniadania", cuisine: "Śniadania i kuchnia międzynarodowa", address: "Pawła Włodkowica 8A, Wrocław", district: "Stare Miasto", price: "środek", description: "Luźny lokal z ogrodem: śniadania, burgery i domowe lemoniady." },
+  { name: "Samarqand", city: "wroclaw", category: "swiat", cuisine: "Kuchnia uzbecka i gruzińska", address: "Stawowa 23, Wrocław", district: "Przedmieście Świdnickie", price: "środek / wyżej", description: "Chinkali, chaczapuri, plov i grill. Uczta dla większego grona." },
+  { name: "Drevny Kocur OVO", city: "wroclaw", category: "swiat", cuisine: "Kuchnia czeska", address: "Podwale 83, Wrocław", district: "Przedmieście Oławskie", price: "środek", description: "Czeskie dania i tankowy Budweiser Budvar w OVO Wrocław." },
+  { name: "BABA", city: "wroclaw", category: "swiat", cuisine: "Modern bistro, gwiazdka Michelin", address: "Nożownicza 1D, Wrocław", district: "Stare Miasto", price: "wyżej", description: "Kameralne bistro Beaty Śniechowskiej z gwiazdką Michelin 2026. Los na specjalną okazję." }
+);
+
 const drawButton = document.querySelector("#draw");
 const againButton = document.querySelector("#again");
 const result = document.querySelector("#result");
@@ -82,13 +111,21 @@ const counterNoun = document.querySelector("#counter-noun");
 const filterButtons = [...document.querySelectorAll(".filter")];
 
 let activeFilter = "all";
+const cityNames = { poznan: "Poznań", wroclaw: "Wrocław" };
+let activeCity = "poznan";
+try {
+  const fromUrl = new URLSearchParams(window.location.search).get("miasto");
+  const saved = window.localStorage.getItem("gdziejemy-city");
+  if (fromUrl && cityNames[fromUrl]) activeCity = fromUrl;
+  else if (saved && cityNames[saved]) activeCity = saved;
+} catch (error) { /* localStorage może być niedostępne */ }
 let deck = [];
 let lastPlaceName = "";
 
 function filteredPlaces() {
-  return activeFilter === "all"
-    ? places
-    : places.filter((place) => place.category === activeFilter);
+  return places.filter((place) =>
+    place.city === activeCity &&
+    (activeFilter === "all" || place.category === activeFilter));
 }
 
 function shuffle(items) {
@@ -174,4 +211,45 @@ filterButtons.forEach((button) => {
 
 drawButton.addEventListener("click", drawPlace);
 againButton.addEventListener("click", drawPlace);
-updateCounter();
+const cityButtons = [...document.querySelectorAll(".city")];
+const cityTrack = document.querySelector(".city-switch-track");
+const cityEyebrow = document.querySelector("#city-eyebrow");
+const footerText = document.querySelector("#footer-text");
+
+function setCity(city, updateUrl = true) {
+  activeCity = city;
+  deck = [];
+  lastPlaceName = "";
+  cityButtons.forEach((button) => {
+    const selected = button.dataset.city === city;
+    button.classList.toggle("is-active", selected);
+    button.setAttribute("aria-pressed", String(selected));
+  });
+  cityTrack.classList.toggle("is-wroclaw", city === "wroclaw");
+  cityEyebrow.textContent = cityNames[city];
+  footerText.textContent = city === "wroclaw"
+    ? "Zrobione we Wrocławiu. Smacznego!"
+    : "Zrobione w Poznaniu. Smacznego!";
+  document.title = `${cityNames[city]} — Gdzie dziś jemy?`;
+  placeName.textContent = "Kliknij i jedziemy";
+  placeMeta.textContent = `Wylosujemy jeden z lokali: ${cityNames[city]}. Bez powtórek, dopóki nie przejdziemy całej listy.`;
+  placeDescription.textContent = "";
+  mapLink.hidden = true;
+  againButton.hidden = true;
+  drawButton.textContent = "Wylosuj miejsce!";
+  try {
+    window.localStorage.setItem("gdziejemy-city", city);
+    if (updateUrl) {
+      const url = new URL(window.location.href);
+      url.searchParams.set("miasto", city);
+      window.history.replaceState(null, "", url);
+    }
+  } catch (error) { /* ignoruj brak dostępu do storage/historii */ }
+  updateCounter();
+}
+
+cityButtons.forEach((button) => {
+  button.addEventListener("click", () => setCity(button.dataset.city));
+});
+setCity(activeCity, false);
+
