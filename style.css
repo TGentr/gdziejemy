@@ -198,6 +198,8 @@ a:focus-visible {
 .map-link[hidden],
 .again[hidden] { display: none; }
 
+.share { background: var(--yellow); font-weight: 800; }
+
 .counter {
   margin: 1rem 0 0;
   padding-top: 1rem;
