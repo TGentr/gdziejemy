@@ -161,7 +161,9 @@ function setCity(city, updateUrl = true) {
     window.localStorage.setItem("gdziejemy-city", city);
     if (updateUrl) {
       const url = new URL(window.location.href);
-      url.searchParams.set("miasto", city);
+      if (city === "poznan") url.searchParams.delete("miasto");
+      else url.searchParams.set("miasto", city);
+      url.searchParams.delete("lokal");
       window.history.replaceState(null, "", url);
     }
   } catch (error) { /* ignoruj brak dostępu do storage/historii */ }
@@ -175,7 +177,7 @@ drawButton.disabled = true;
 drawButton.textContent = "Ładowanie lokali…";
 setCity(activeCity, false);
 
-fetch("places.json?v=20261217b")
+fetch("places.json?v=20261217c")
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
@@ -188,8 +190,12 @@ fetch("places.json?v=20261217b")
     updateCounter();
     const sharedSlug = new URLSearchParams(window.location.search).get("lokal");
     if (sharedSlug) {
-      const shared = places.find((place) => place.city === activeCity && placeSlug(place) === sharedSlug);
-      if (shared) showPlace(shared);
+      const shared = places.find((place) => place.city === activeCity && placeSlug(place) === sharedSlug)
+        || places.find((place) => placeSlug(place) === sharedSlug);
+      if (shared) {
+        if (shared.city !== activeCity) setCity(shared.city, false);
+        showPlace(shared);
+      }
     }
   })
   .catch(() => {
@@ -204,7 +210,8 @@ fetch("places.json?v=20261217b")
 shareButton.addEventListener("click", async () => {
   if (!currentPlace) return;
   const url = new URL(window.location.href);
-  url.searchParams.set("miasto", currentPlace.city);
+  if (currentPlace.city === "poznan") url.searchParams.delete("miasto");
+  else url.searchParams.set("miasto", currentPlace.city);
   url.searchParams.set("lokal", placeSlug(currentPlace));
   const shareData = {
     title: "Gdzie dziś jemy?",
