@@ -1001,6 +1001,61 @@
     "placeId": null
   },
   {
+    "name": "IDA Kuchnia i Wino",
+    "city": "wroclaw",
+    "category": "polska",
+    "cuisine": "Nowoczesna kuchnia polska, Bib Gourmand Michelin",
+    "address": "Łazienna 4, Wrocław",
+    "district": "Stare Miasto",
+    "price": "środek / wyżej",
+    "description": "Polskie klasyki w nowej odsłonie: żurek, pierogi i kopytka, do tego polskie wina. Bib Gourmand Michelin.",
+    "placeId": null
+  },
+  {
+    "name": "Pijalni Wino & Bistro",
+    "city": "wroclaw",
+    "category": "swiat",
+    "cuisine": "Sezonowa kuchnia europejska i wino naturalne",
+    "address": "Michała Wrocławczyka 42/1U, Wrocław",
+    "district": "Grunwald",
+    "price": "środek / wyżej",
+    "description": "Luźne bistro przy wrocławskim Manhattanie: sezonowe talerze do dzielenia i wina niskointerwencyjne na kieliszki. Bib Gourmand Michelin 2026.",
+    "placeId": null
+  },
+  {
+    "name": "Mercado Tapas Bistro",
+    "city": "wroclaw",
+    "category": "swiat",
+    "cuisine": "Kuchnia hiszpańska, tapas",
+    "address": "Wojciecha Bogusławskiego 15, Wrocław",
+    "district": "Przedmieście Świdnickie",
+    "price": "środek",
+    "description": "Hiszpańskie tapas pod nasypem kolejowym: patatas bravas, croquetas i pan con tomate, bez rezerwacji.",
+    "placeId": null
+  },
+  {
+    "name": "dinette",
+    "city": "wroclaw",
+    "category": "sniadania",
+    "cuisine": "Śniadania, piekarnia i bistro",
+    "address": "Świdnicka 40, Wrocław",
+    "district": "Przedmieście Świdnickie",
+    "price": "środek / wyżej",
+    "description": "Śniadania na własnym chlebie na zakwasie w DH Renoma, potem sezonowe menu bistro. W przewodniku Michelin.",
+    "placeId": null
+  },
+  {
+    "name": "Piekarnia Sąsiedzi Wrocławczyka",
+    "city": "wroclaw",
+    "category": "sniadania",
+    "cuisine": "Piekarnia i śniadania",
+    "address": "Michała Wrocławczyka 37, Wrocław",
+    "district": "Grunwald",
+    "price": "środek",
+    "description": "Sąsiedzka piekarnia na Grunwaldzie: chleb na zakwasie, cynamonki i kreatywne śniadania na miejscu.",
+    "placeId": null
+  },
+  {
     "name": "OSTRO",
     "city": "gdansk",
     "category": "pizza",

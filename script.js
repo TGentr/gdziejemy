@@ -177,7 +177,7 @@ drawButton.disabled = true;
 drawButton.textContent = "Ładowanie lokali…";
 setCity(activeCity, false);
 
-fetch("places.json?v=20261217c")
+fetch("places.json?v=20261217d")
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
