@@ -3,6 +3,7 @@ let places = [];
 
 const drawButton = document.querySelector("#draw");
 const againButton = document.querySelector("#again");
+const shareButton = document.querySelector("#share");
 const result = document.querySelector("#result");
 const placeName = document.querySelector("#place-name");
 const placeMeta = document.querySelector("#place-meta");
@@ -24,6 +25,7 @@ try {
 } catch (error) { /* localStorage może być niedostępne */ }
 let deck = [];
 let lastPlaceName = "";
+let currentPlace = null;
 
 function filteredPlaces() {
   return places.filter((place) =>
@@ -63,7 +65,16 @@ function updateCounter() {
   counterNoun.textContent = placeNoun(count);
 }
 
+function placeSlug(place) {
+  return place.name.toLowerCase()
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/ł/g, "l")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
 function showPlace(place) {
+  currentPlace = place;
   lastPlaceName = place.name;
   placeName.textContent = place.name;
   placeMeta.textContent = `${place.cuisine} · ${place.district} · ${place.address} · ceny: ${place.price}`;
@@ -71,6 +82,8 @@ function showPlace(place) {
   mapLink.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${place.name}, ${place.address}`)}`;
   mapLink.hidden = false;
   againButton.hidden = false;
+  shareButton.hidden = false;
+  shareButton.textContent = "Udostępnij wynik";
   drawButton.textContent = "Losuj jeszcze raz!";
 }
 
@@ -141,6 +154,8 @@ function setCity(city, updateUrl = true) {
   placeDescription.textContent = "";
   mapLink.hidden = true;
   againButton.hidden = true;
+  shareButton.hidden = true;
+  currentPlace = null;
   drawButton.textContent = "Wylosuj miejsce!";
   try {
     window.localStorage.setItem("gdziejemy-city", city);
@@ -160,7 +175,7 @@ drawButton.disabled = true;
 drawButton.textContent = "Ładowanie lokali…";
 setCity(activeCity, false);
 
-fetch("places.json?v=20261217a")
+fetch("places.json?v=20261217b")
   .then((response) => {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
@@ -171,6 +186,11 @@ fetch("places.json?v=20261217a")
     drawButton.disabled = false;
     drawButton.textContent = "Wylosuj miejsce!";
     updateCounter();
+    const sharedSlug = new URLSearchParams(window.location.search).get("lokal");
+    if (sharedSlug) {
+      const shared = places.find((place) => place.city === activeCity && placeSlug(place) === sharedSlug);
+      if (shared) showPlace(shared);
+    }
   })
   .catch(() => {
     placeName.textContent = "Nie udało się wczytać lokali";
@@ -180,3 +200,24 @@ fetch("places.json?v=20261217a")
     drawButton.onclick = () => window.location.reload();
   });
 
+
+shareButton.addEventListener("click", async () => {
+  if (!currentPlace) return;
+  const url = new URL(window.location.href);
+  url.searchParams.set("miasto", currentPlace.city);
+  url.searchParams.set("lokal", placeSlug(currentPlace));
+  const shareData = {
+    title: "Gdzie dziś jemy?",
+    text: `Dziś jemy: ${currentPlace.name} (${currentPlace.cuisine}, ${currentPlace.address}). Losuj ze mną:`,
+    url: url.toString(),
+  };
+  try {
+    if (navigator.share) {
+      await navigator.share(shareData);
+    } else {
+      await navigator.clipboard.writeText(`${shareData.text} ${shareData.url}`);
+      shareButton.textContent = "Skopiowano link!";
+      window.setTimeout(() => { shareButton.textContent = "Udostępnij wynik"; }, 2000);
+    }
+  } catch (error) { /* użytkownik anulował udostępnianie */ }
+});
