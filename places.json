@@ -1320,6 +1320,61 @@
     "placeId": null
   },
   {
+    "name": "MDWA",
+    "city": "gdansk",
+    "category": "swiat",
+    "cuisine": "Fine dining, menu degustacyjne inspirowane Gdańskiem i Kaszubami",
+    "address": "Targ Rybny 1, Gdańsk",
+    "district": "Śródmieście",
+    "price": "wyżej",
+    "description": "Kameralne menu degustacyjne szefa Dominika Karpika w Hiltonie, wyróżnione w przewodniku Michelin 2026; rezerwacja konieczna.",
+    "placeId": null
+  },
+  {
+    "name": "Babette",
+    "city": "gdansk",
+    "category": "sniadania",
+    "cuisine": "Pracownia zupy i chleba, śniadania",
+    "address": "Garncarska 4/6, Gdańsk",
+    "district": "Śródmieście",
+    "price": "środek",
+    "description": "Domowe zupy, chleb na zakwasie i smarowidła podawane jak tapas, do tego śniadania i własny kwas chlebowy.",
+    "placeId": null
+  },
+  {
+    "name": "Miss Hotpot",
+    "city": "gdansk",
+    "category": "azjatycka",
+    "cuisine": "Chiński hot pot all you can eat",
+    "address": "Chmielna 26, Gdańsk",
+    "district": "Śródmieście",
+    "price": "środek / wyżej",
+    "description": "Samodzielnie gotujesz mięsa, owoce morza i warzywa w bulionie przy stole; bufet sosów w cenie.",
+    "placeId": null
+  },
+  {
+    "name": "Manna 68",
+    "city": "gdansk",
+    "category": "wege",
+    "cuisine": "Kuchnia wegańska",
+    "address": "Świętego Ducha 68, Gdańsk",
+    "district": "Śródmieście",
+    "price": "środek",
+    "description": "W pełni wegańska restauracja przy Bazylice Mariackiej: kreatywne dania z całego świata, od lasagne po tikka masala.",
+    "placeId": null
+  },
+  {
+    "name": "Restauracja Kubicki",
+    "city": "gdansk",
+    "category": "polska",
+    "cuisine": "Kuchnia polska z nowoczesnym twistem",
+    "address": "Wartka 5, Gdańsk",
+    "district": "Śródmieście",
+    "price": "środek / wyżej",
+    "description": "Najstarsza restauracja w Gdańsku, działa od 1918 roku nad Motławą: golonka, kaczka i dziczyzna.",
+    "placeId": null
+  },
+  {
     "name": "Pizzaiolo",
     "city": "warszawa",
     "category": "pizza",
