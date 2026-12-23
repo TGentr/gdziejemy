@@ -1901,5 +1901,60 @@
     "price": "wyżej",
     "description": "Jedyna w Polsce restauracja z dwiema gwiazdkami Michelin — los na wielką okazję, rezerwacja konieczna.",
     "placeId": null
+  },
+  {
+    "name": "Warszawski Tygrys",
+    "city": "warszawa",
+    "category": "azjatycka",
+    "cuisine": "Fusion: Warszawa i Azja Południowo-Wschodnia",
+    "address": "plac Konstytucji 5, Warszawa",
+    "district": "Śródmieście",
+    "price": "środek / wyżej",
+    "description": "Projekt Ferment Group pod arkadami placu Konstytucji: pyzy z kimchi, rosół z miso i kaczka po warszawsko-pekińsku.",
+    "placeId": null
+  },
+  {
+    "name": "Tables",
+    "city": "warszawa",
+    "category": "sniadania",
+    "cuisine": "Modern bistro, brunch weekendowy",
+    "address": "Ząbkowska 7, Warszawa",
+    "district": "Praga-Północ",
+    "price": "środek / wyżej",
+    "description": "Kameralne bistro na Pradze: weekendowy brunch, a wieczorem kolacje z winem i koktajlami przy Ząbkowskiej.",
+    "placeId": null
+  },
+  {
+    "name": "Baba Jaga",
+    "city": "warszawa",
+    "category": "polska",
+    "cuisine": "Nowoczesna kuchnia polska",
+    "address": "Wronia 10, Warszawa",
+    "district": "Wola",
+    "price": "środek / wyżej",
+    "description": "Polskie klasyki w nowej odsłonie w Towarowej 22, m.in. schabowy z pianą parmezanową i policzki wołowe.",
+    "placeId": null
+  },
+  {
+    "name": "Cou Cou Bistro",
+    "city": "warszawa",
+    "category": "sniadania",
+    "cuisine": "Bistro europejskie z francuskim akcentem",
+    "address": "Wołoska 3, Warszawa",
+    "district": "Mokotów",
+    "price": "środek / wyżej",
+    "description": "Mokotowskie bistro od ekipy Lou Lou i Mur Mur: śniadania, lunche i kolacje w formule comfort food.",
+    "placeId": null
+  },
+  {
+    "name": "LE ROI",
+    "city": "warszawa",
+    "category": "swiat",
+    "cuisine": "Kuchnia francuska, inspiracja Riwierą Francuską",
+    "address": "plac Małachowskiego 2, Warszawa",
+    "district": "Śródmieście",
+    "price": "wyżej",
+    "description": "Otwarta w grudniu 2026 restauracja w Kamienicy Krasińskich naprzeciw Zachęty: zupa cebulowa, ślimaki burgundzkie i homar Thermidor.",
+    "placeId": null
   }
 ]
