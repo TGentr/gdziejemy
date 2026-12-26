@@ -1956,5 +1956,60 @@
     "price": "wyżej",
     "description": "Otwarta w grudniu 2026 restauracja w Kamienicy Krasińskich naprzeciw Zachęty: zupa cebulowa, ślimaki burgundzkie i homar Thermidor.",
     "placeId": null
+  },
+  {
+    "name": "Nat Bistro",
+    "city": "krakow",
+    "category": "polska",
+    "cuisine": "Kuchnia tradycyjna, bistro i wina naturalne",
+    "address": "Krakowska 34, Kraków",
+    "district": "Kazimierz",
+    "price": "środek",
+    "description": "Kameralne bistro z Bib Gourmand Michelin 2026 i nagrodą Young Chef dla Idy Malec: talerze do dzielenia, sezonowe produkty i wina naturalne.",
+    "placeId": null
+  },
+  {
+    "name": "Dala Restaurang",
+    "city": "krakow",
+    "category": "swiat",
+    "cuisine": "Kuchnia szwedzka",
+    "address": "Krakowska 35, Kraków",
+    "district": "Kazimierz",
+    "price": "środek",
+    "description": "Szwedzka restauracja ekipy Kaffe Bageri Stockholm: fika i bułeczki kardamonowe rano, wieczorem małe talerze i koktajle.",
+    "placeId": null
+  },
+  {
+    "name": "NŌM Sando & Street Food",
+    "city": "krakow",
+    "category": "azjatycka",
+    "cuisine": "Japońskie kanapki sando i street food",
+    "address": "Rynek Kleparski 20/33, Kraków",
+    "district": "Kleparz",
+    "price": "tanio / środek",
+    "description": "Nowy adres na Starym Kleparzu (od listopada 2026): japońskie sando na miękkim chlebie mlecznym shokupan.",
+    "placeId": null
+  },
+  {
+    "name": "Ósma Rano",
+    "city": "krakow",
+    "category": "sniadania",
+    "cuisine": "Śniadania, brunch i lunch",
+    "address": "Podwale 4, Kraków",
+    "district": "Stare Miasto",
+    "price": "środek",
+    "description": "Śniadaniownia przy Plantach czynna codziennie od 8:00 do 20:00: zestawy śniadaniowe, kanapki i tureckie jajka.",
+    "placeId": null
+  },
+  {
+    "name": "No Bones Vegan Food",
+    "city": "krakow",
+    "category": "wege",
+    "cuisine": "Kuchnia wegańska, polskie klasyki po roślinnemu",
+    "address": "Bracka 15, Kraków",
+    "district": "Stare Miasto",
+    "price": "środek",
+    "description": "W pełni wegańska restauracja krok od Rynku: pierogi, żurek i roślinne wersje polskich klasyków oraz dania azjatyckie.",
+    "placeId": null
   }
 ]
