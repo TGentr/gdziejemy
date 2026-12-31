@@ -2011,5 +2011,60 @@
     "price": "środek",
     "description": "W pełni wegańska restauracja krok od Rynku: pierogi, żurek i roślinne wersje polskich klasyków oraz dania azjatyckie.",
     "placeId": null
+  },
+  {
+    "name": "Restauracja Tarasowa",
+    "city": "wroclaw",
+    "category": "polska",
+    "cuisine": "Sezonowa kuchnia polska, Bib Gourmand Michelin",
+    "address": "Wystawowa 1, Wrocław",
+    "district": "Zalesie",
+    "price": "środek / wyżej",
+    "description": "Restauracja przy Hali Stulecia z Bib Gourmand Michelin i tarasem na Pergolę oraz fontannę multimedialną; sezonowa karta oparta na lokalnych produktach.",
+    "placeId": null
+  },
+  {
+    "name": "Młoda Polska bistro & pianino",
+    "city": "wroclaw",
+    "category": "polska",
+    "cuisine": "Nowoczesna kuchnia polska i pianino na żywo",
+    "address": "Plac Solny 4, Wrocław",
+    "district": "Stare Miasto",
+    "price": "środek / wyżej",
+    "description": "Bistro Beaty Śniechowskiej w kamienicy Oppenheimów przy placu Solnym: polskie klasyki z twistem, pierogi, schabowy i pianino na żywo.",
+    "placeId": null
+  },
+  {
+    "name": "Nafta Neo Bistro",
+    "city": "wroclaw",
+    "category": "swiat",
+    "cuisine": "Kuchnia europejska z akcentem śródziemnomorskim",
+    "address": "Krakowska 180, Wrocław",
+    "district": "Książ Mały",
+    "price": "środek / wyżej",
+    "description": "Bistro z rekomendacją Michelin w Dawnej Pralni: ceglane wnętrze, ogród zimowy z drzewem i sezonowa karta z koktajlami.",
+    "placeId": null
+  },
+  {
+    "name": "Pani Basmati",
+    "city": "wroclaw",
+    "category": "swiat",
+    "cuisine": "Kuchnia indyjska, dosa i klasyki",
+    "address": "Ofiar Oświęcimskich 19, Wrocław",
+    "district": "Stare Miasto",
+    "price": "środek",
+    "description": "Nowa indyjska restauracja otwarta w listopadzie 2026 przy Ofiar Oświęcimskich: dosa, curry i masale komponowane od zera przez szefową Swaroopę.",
+    "placeId": null
+  },
+  {
+    "name": "Chleboteka Sikorskiego",
+    "city": "wroclaw",
+    "category": "sniadania",
+    "cuisine": "Piekarnia, śniadania i lunch",
+    "address": "Gen. Władysława Sikorskiego 7a, Wrocław",
+    "district": "Szczepin",
+    "price": "środek",
+    "description": "Nowy lokal wrocławskiej Chleboteki ze śniadaniami i lunchem: własne pieczywo, wypieki pistacjowe i słodkie oraz wytrawne opcje na rano.",
+    "placeId": null
   }
 ]
