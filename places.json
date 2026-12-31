@@ -825,17 +825,6 @@
     "placeId": null
   },
   {
-    "name": "W kontakcie",
-    "city": "wroclaw",
-    "category": "wege",
-    "cuisine": "Kuchnia wegetariańska i śniadania",
-    "address": "Benedykta Polaka 12/1b, Wrocław",
-    "district": "Ołbin",
-    "price": "środek",
-    "description": "Legendarny hummus, pasty i śniadania do skomponowania na Ołbinie.",
-    "placeId": null
-  },
-  {
     "name": "SETKA",
     "city": "wroclaw",
     "category": "polska",
