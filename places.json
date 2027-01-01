@@ -2055,5 +2055,60 @@
     "price": "środek",
     "description": "Nowy lokal wrocławskiej Chleboteki ze śniadaniami i lunchem: własne pieczywo, wypieki pistacjowe i słodkie oraz wytrawne opcje na rano.",
     "placeId": null
+  },
+  {
+    "name": "Brut Bistro",
+    "city": "gdansk",
+    "category": "polska",
+    "cuisine": "Nowoczesna kuchnia polska, Bib Gourmand Michelin 2026",
+    "address": "Toruńska 25, Gdańsk",
+    "district": "Dolne Miasto",
+    "price": "środek / wyżej",
+    "description": "Małe neo-bistro na Dolnym Mieście: sezonowa karta z polskim sercem, dania z ognia i długa lista win od małych producentów. W 2026 r. dostało Bib Gourmand Michelin.",
+    "placeId": null
+  },
+  {
+    "name": "Hewelke",
+    "city": "gdansk",
+    "category": "swiat",
+    "cuisine": "Kuchnia świata i piekarnia, Bib Gourmand Michelin 2026",
+    "address": "Jana Kilińskiego 7, Gdańsk",
+    "district": "Wrzeszcz Dolny",
+    "price": "środek",
+    "description": "Restauracja i piekarnia w dawnej browarni we Wrzeszczu: rano własne pieczywo, po południu kuchnia świata i koktajle. Bib Gourmand Michelin 2026.",
+    "placeId": null
+  },
+  {
+    "name": "Rummaneh",
+    "city": "gdansk",
+    "category": "swiat",
+    "cuisine": "Kuchnia arabska Lewantu",
+    "address": "Kartuska 88B, Gdańsk",
+    "district": "Siedlce",
+    "price": "tanio / środek",
+    "description": "Nowy, domowy lokal z kuchnią Lewantu na Siedlcach: hummus, falafele, ful i talerze z granatem w roli głównej. Bez szyldu, za to z charakterem.",
+    "placeId": null
+  },
+  {
+    "name": "to.gather",
+    "city": "gdansk",
+    "category": "azjatycka",
+    "cuisine": "Sushi i nowoczesna kuchnia japońska",
+    "address": "Stępkarska 7/U1, Gdańsk",
+    "district": "Śródmieście",
+    "price": "środek / wyżej",
+    "description": "Sushi i kuchnia japońska nowej fali przy Motławie: nigiri, uramaki, sashimi i koktajle w futurystycznym wnętrzu. Dobre na wieczór, otwiera się po południu.",
+    "placeId": null
+  },
+  {
+    "name": "Bistro Oliwa",
+    "city": "gdansk",
+    "category": "sniadania",
+    "cuisine": "Śniadania i sezonowe bistro",
+    "address": "aleja Grunwaldzka 501, Gdańsk",
+    "district": "Oliwa",
+    "price": "środek",
+    "description": "Bistro czynne w dzień w sercu Oliwy: śniadania od 8:00, sezonowe dania po południu, świeże pieczywo i kultowy Sernik Oliwski.",
+    "placeId": null
   }
 ]
